@@ -580,6 +580,7 @@ function outcome(){
  showDialog(title,notice+'<div class="detail">'+hint+'</div><div class="acts">'+cancel+'<button id="accept" class="btn primary"'+disabled+'>确定</button></div>',!!notice)
 }
 function clearAddError(){
+ if($('addError').hidden&&$('ok').textContent==='确定')return
  $('addError').hidden=true;$('ok').textContent='确定'
 }
 function submit(){

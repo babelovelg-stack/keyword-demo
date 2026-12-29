@@ -439,6 +439,7 @@ $('type').onchange=()=>{
 $('config').addEventListener('input',clearAddError)
 $('config').addEventListener('change',clearAddError)
 function clearAddError(){
+ if($('addError').hidden&&$('ok').textContent==='确定')return
  $('addError').hidden=true;$('ok').textContent='确定'
 }
 function setPanel(open){
